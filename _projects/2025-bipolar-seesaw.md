@@ -4,7 +4,7 @@ title: Bipolar Seesaw Model
 description: Reproducing the SJ03 Thermodynamic Ocean Model for PartIB Small-Group Supervision
 img: assets/img/2025-bipolar-seesaw-bg.png
 importance: 3
-category: Paleoclimate
+category: Climate
 ---
 
 *This group assignment was part of our small-group supervision series at Cambridge—a regular teaching format rather than a formal research project. In this session, our supervisors Matt Osman and Peisong Zheng tasked us with reproducing and interrogating the minimal thermodynamic “bipolar seesaw” model proposed by Stocker & Johnsen (2003, hereafter *SJ03*). I really enjoyed exploring the paper, brainstorming with my groupmates, and writing the code from scratch. Credit goes to Anna for helping to visualise and analyse the results, and to Sally and Maribel for their contributions to the write-up and presentation.*
