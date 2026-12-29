@@ -2,10 +2,10 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Let's explore atmospheric, cryospheric, biospheric and lithospheric dynamics together!
+description: Ice, oceans and climate are at the heart of my research, but the rest of the Earth system fascinates me just as much. Here are some projects I've been working on!
 nav: true
 nav_order: 2
-display_categories: [Paleoclimate, Atmosphere, Cryosphere, Biosphere, Lithosphere, Methodology]
+display_categories: [Climate, Cryosphere, Biosphere, Lithosphere]
 horizontal: false
 ---
 
