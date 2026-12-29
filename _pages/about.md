@@ -6,7 +6,7 @@ subtitle: Department of Applied Mathematics and Theoretical Physics, University 
 
 profile:
   align: right
-  image: prof_pic_4.JPG
+  image: prof_pic_4.jpg
   image_circular: false # crops the image to make it circular
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
