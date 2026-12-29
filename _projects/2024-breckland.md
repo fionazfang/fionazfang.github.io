@@ -4,7 +4,7 @@ title: Heather and Grass Stripes in Breckland Area
 description: Interaction Between Bedrock, Soil, and Vegetation in the Heather and Grass Stripes of Breckland
 img: assets/img/2024-breckland-figure2.png
 importance: 2
-category: Biosphere
+category: Cryosphere
 giscus_comments: true
 ---
 
