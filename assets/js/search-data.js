@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-projects",
           title: "projects",
-          description: "Let&#39;s explore atmospheric, cryospheric, biospheric and lithospheric dynamics together!",
+          description: "Ice, oceans and climate are at the heart of my research, but the rest of the Earth system fascinates me just as much. Here are some projects I&#39;ve been working on!",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
