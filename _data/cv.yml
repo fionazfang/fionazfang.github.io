@@ -11,8 +11,16 @@
 - title: Education
   type: time_table
   contents:
-    - title: Geography BA
-      institution: University of Cambridge, United Kingdom
+    - title: Mphil in Quantitative Climate and Environmental Science
+      institution: Department of Applied Mathematics and Theoretical Physics, University of Cambridge
+      year: 2026-2027
+      description:
+        - Trinity Hall Postgraduate Research Studentship 
+        - "Courses: Geophysical fluid dynamics, laboratory and numerical methods, climate data analysis"
+        - "Thesis: Modelling Three Million Years of Climate and Ice Sheet Evolution" 
+        - Cambridge Climate Society Research Officer
+    - title: BA in Geography
+      institution: Department of Geography, University of Cambridge
       year: 2023-2026
       description:
         - Majored in physical geography (climatology, glaciology, atmospheric science, volcanology, ecology and data analysis)
@@ -25,9 +33,9 @@
       institution: Nanjing Foreign Language School, China
       year: 2017-2023
       description:
-        - Self-taught A Level A*A*A*A*A 
+        - Self-taught A Level A*A*A*A*A*
         - IELTS 8.5 (C2 level)
-        - 15th International Earth Science Olympiad Chinese Team Member (national top 8/40000)
+        - 15th International Earth Science Olympiad Chinese Team Member (CESO national top 8/40000; IESO gold medalist in NTFI)
 
 - title: Experience
   type: time_table
@@ -38,7 +46,7 @@
       year: 2026
       description:
         - "Project Title: Combining observations and machine learning to infer ocean turbulence"
-        - "Technical skills: TBD"
+        - Developing machine learning models (including XGBoost, CART, and neural networks) to infer ocean turbulent dissipation rate from microstructure observation datasets (n ≈ 5,000), before applying the models to global hydrographic data from shipboard CTD, Argo floats, and Deep Argo observations.
 
     - title: Research Assistant
       institution: University of Leeds
@@ -77,26 +85,10 @@
       year: 2025
       description: A first-class coursework (92%) in which I developed and calibrated a process-based model of Haut Glacier d’Arolla, and applied it to explore the glacier's climate sensitivity and potential future behaviour. 
       
-    - title: <a href="https://fionazfang.github.io/projects/2025-biogeo">Developing A Tree Ring Chronology</a>
-      year: 2025
-      description: A first-class coursework (98%) in which I built and analysed a tree ring width chronology using Scots Pine samples from Pinar Grande, Spain. 
-      
     - title: <a href="https://fionazfang.github.io/projects/2023-orbit">Orbital Control over the Past 1.5 Ma</a>
       year: 2023
       description: A conference publication that explores the influence of seasonal and latitudinal insolation distribution on climate variability over the past 1.5 Ma.
       
-    - title: <a href="https://fionazfang.github.io/projects/2025-volcano">Global Volcanic Hazards - A Quantitative View</a>
-      year: 2025
-      description: A first class coursework (92%) which applies spatial and statistical quantitative approaches to assess global distribution and impacts of volcanic hazards. 
-      
-    - title: <a href="https://fionazfang.github.io/projects/2025-breckland">Breckland's Periglacial Patterned Ground</a>
-      year: 2025
-      description: A first class research proposal (83%) which aims to investigate the periglacial patterned ground in Breckland, East Anglia, UK using unmanned aerial vehicles, ground-penentrating radar, and sediment study methods.
-      
-    - title: <a href="https://github.com/fionazfang/High_Altitude_Balloon">CUSF High Altitude Balloon Project</a>
-      year: 2024 - 2025
-      description: Source code for Cambridge University Spaceflight Society High Altitude Balloon project
-
 - title: Honors and Awards
   type: time_table
   contents:
