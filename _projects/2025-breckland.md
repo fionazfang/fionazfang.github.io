@@ -4,7 +4,7 @@ title: Breckland's Periglacial Patterned Ground
 description: Linking Surface Morphology, Subsurface Structures, and Sediment Microfabrics Methods
 img: assets/img/2025-breckland-bg.jpg
 importance: 3
-category: Paleoclimate
+category: Climate
 giscus_comments: true
 ---
 
